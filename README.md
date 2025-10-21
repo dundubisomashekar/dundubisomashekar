@@ -1,4 +1,4 @@
-## Hi there 👋
+## I am new coder with lot of passion👋
 
 <!--
 **dundubisomashekar/dundubisomashekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
